@@ -1,0 +1,91 @@
+:root{
+    --teal:#2ec1ac;
+    --teal_hover:#279e8c;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+}
+.swiper-container {
+    width: 100%;
+    height: auto;
+    max-height: 500px; /* Max height for the swiper */
+}
+.swiper-slide img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+
+
+}
+.custom-bg{
+    background-color: var(--teal);
+    border: 1px solid var(--teal);
+}
+.custom-bg:hover{
+    background-color: var(--teal_hover);
+    border-color: var(--teal_hover);
+}
+
+     
+.custom-footer {
+    background-color: #f8f9fa;
+    border-top: 1px solid #dee2e6;
+    margin-top: auto;
+    width: 100%;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+/* Footer headings */
+.custom-footer h3,
+.custom-footer h5 {
+    color: #343a40;
+}
+
+/* Footer links */
+.custom-footer a {
+    color: #212529;
+    text-decoration: none;
+    transition: 0.3s;
+    display: block;
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.custom-footer a:hover {
+    color: #0d6efd;
+    text-decoration: underline;
+}
+
+/* Footer icons */
+.custom-footer i {
+    color: #0d6efd;
+    margin-right: 5px;
+}
+
+/* Footer bottom section */
+.footer-bottom {
+    background-color: #212529;
+    color: #fff;
+    font-size: 14px;
+    padding: 15px 0;
+    text-align: center;
+    width: 100%;
+}
+
+.custom-alert {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    z-index: 9999;
+}
+
+
+      .btn-primary-custom {
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            border: none;
+   
+   
+        }

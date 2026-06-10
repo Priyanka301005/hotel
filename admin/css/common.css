@@ -1,0 +1,75 @@
+:root{
+    --teal:#2ec1ac;
+    --teal_hover:#279e8c;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+}
+.swiper-container {
+    width: 100%;
+    height: auto;
+    max-height: 500px; /* Max height for the swiper */
+}
+.swiper-slide img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+
+
+}
+.custom-bg{
+    background-color: var(--teal);
+    border: 1px solid var(--teal);
+}
+.custom-bg:hover{
+    background-color: var(--teal_hover);
+    border-color: var(--teal_hover);
+}
+.bg-plum{
+    background-color:plum;
+}
+
+
+#dashboard-menu
+{
+    position: fixed;
+    height: 100%;
+    z-index: 11;
+}
+
+.scroll-box {
+  height: 200px;
+  overflow: auto;
+}
+
+.scroll-box::-webkit-scrollbar {
+  width: 10px;
+}
+
+.scroll-box::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.scroll-box::-webkit-scrollbar-thumb {
+  background: rgb(36,36,36);
+}
+
+.scroll-box::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+
+@media screen and (max-width: 991px) {
+    #dashboard-menu {
+        height: auto;
+        width: 100%;
+    }
+    #main-content{
+        margin-top: 60px;
+
+    }
+}
+
+
